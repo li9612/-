@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>恩泽斯：新人纪元</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="game">
+
+    <!-- 标题栏 -->
+    <div class="header">
+      <h1>恩泽斯 · 新人纪元</h1>
+      <div class="sub">ENZES · THE LEGEND CONTINUES —— 公测首日，写下你的传说</div>
+    </div>
+
+    <!-- 常驻状态栏 -->
+    <div class="status">
+      <span class="chip" id="stat-cls">职业<span class="v">—</span></span>
+      <span class="chip" id="stat-camp">阵营<span class="v">—</span></span>
+      <span class="chip" id="stat-war">战力<span class="v">0</span></span>
+      <span class="chip" id="stat-tech">巧技<span class="v">0</span></span>
+      <span class="chip" id="stat-gold">金币<span class="v">0</span></span>
+    </div>
+
+    <!-- 系统公告条 -->
+    <div class="announce" id="announce"></div>
+
+    <!-- 剧情舞台 -->
+    <div class="stage" id="stage"></div>
+
+    <!-- 底部操作 -->
+    <div class="footer">
+      <button id="btn-continue">继续上局</button>
+      <button id="btn-restart">重新开始</button>
+    </div>
+
+  </div>
+
+  <script src="js/world.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

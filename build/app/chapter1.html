@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>恩泽斯：新人纪元 — 第一章 · 崛起之路</title>
+  <link rel="stylesheet" href="css/chapter1.css">
+</head>
+<body>
+
+  <!-- 背景图层（双层交叉淡入淡出） -->
+  <div class="bg-layer active" id="bg-layer"></div>
+  <div class="bg-layer" id="bg-layer2"></div>
+  <div class="bg-overlay"></div>
+
+  <!-- 游戏主体 -->
+  <div class="game">
+
+    <!-- 标题栏 -->
+    <div class="header">
+      <h1>恩泽斯 · 新人纪元</h1>
+      <div class="sub">第一章 · 崛起之路 —— 公测首日，写下你的传说</div>
+    </div>
+
+    <!-- 常驻状态栏 -->
+    <div class="status">
+      <span class="chip" id="stat-cls">职业<span class="v">—</span></span>
+      <span class="chip" id="stat-camp">阵营<span class="v">—</span></span>
+      <span class="chip" id="stat-war">战力<span class="v">0</span></span>
+      <span class="chip" id="stat-tech">巧技<span class="v">0</span></span>
+      <span class="chip" id="stat-magic">法术<span class="v">0</span></span>
+      <span class="chip" id="stat-gold">金币<span class="v">0</span></span>
+      <span class="chip" id="stat-rep">声望<span class="v">0</span></span>
+      <span class="chip" id="stat-sp">技能点<span class="v">0</span></span>
+    </div>
+
+    <!-- 系统公告条 -->
+    <div class="announce" id="announce"></div>
+
+    <!-- 剧情舞台 -->
+    <div class="stage" id="stage">
+      <div id="node-title" class="node-title"></div>
+      <div id="story" class="story"></div>
+      <div id="choices" class="choices"></div>
+    </div>
+
+    <!-- 底部操作 -->
+    <div class="footer">
+      <button id="btn-continue">继续上局</button>
+      <button id="btn-restart">重新开始</button>
+    </div>
+
+  </div>
+
+  <script src="js/chapter1_data.js"></script>
+  <script src="js/chapter1_engine.js"></script>
+</body>
+</html>
